@@ -1,0 +1,1 @@
+*PotionAbilities* is a very basic magic mod, which tries to integrate into vanilla and therefore uses vanilla-potion-effects as magical abilities.
